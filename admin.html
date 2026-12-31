@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>T.N Admin</title><link rel="stylesheet" href="/styles.css"><style>.panel{width:min(100% - 24px,900px)}.box{overflow-x:auto}td{padding:6px 10px;border-bottom:1px solid var(--line);font-size:13px}</style></head><body>
+<header class="topbar"><span class="tn">T.N ADMIN</span></header>
+<section class="panel" id="gate"><h2>Admin Login</h2>
+<form id="login"><label>Username <input name="username" required></label><label>Password <input name="password" type="password" required></label><button class="btn primary wide">Log In</button></form>
+<details><summary>Initial Admin Setup (first time only)</summary><form id="setup"><label>Setup key <input name="key" type="password" required></label><label>Admin One username <input name="username" required></label><label>Password (12+) <input name="password" type="password" required></label><button class="btn secondary wide">Create Admin One</button></form></details></section>
+<section class="panel hidden" id="dash"><h2 id="who"></h2><button class="btn quiet" id="out">Log Out</button>
+<h3>Dashboard</h3><p id="summary"></p><h3>Payment Verification</h3><div class="box" id="payments"></div><h3>Clients &amp; Subscriptions</h3><div class="box" id="clients"></div>
+<h3>Client Login History</h3><div class="box" id="logins"></div>
+<h3>Admin Management</h3><div class="box" id="admins"></div><form id="admin-form"><label>Role <select name="role"><option value="2">Admin Two</option><option value="3">Admin Three (view only)</option></select></label><label>Username <input name="username" required></label><label>Password (12+) <input name="password" type="password" required></label><button class="btn secondary wide">Save Admin</button></form>
+<h3>Activity &amp; Login History</h3><div class="box" id="history"></div></section>
+<p class="notice panel" id="msg" role="status"></p><script src="/admin.js"></script></body></html>

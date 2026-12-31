@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#100b0d"><title>The Project of Privacy</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="glow glow-a"></div><div class="glow glow-b"></div>
+  <header class="topbar"><a class="tn" href="#" aria-label="The Project of Privacy">T.N</a></header>
+
+  <main id="welcome" class="screen welcome">
+    <div class="welcome-inner">
+      <div class="p-logo">P<span>.</span></div>
+      <p class="eyebrow">THE PROJECT OF PRIVACY</p>
+      <h1>A private space<br>for what matters.</h1>
+      <p class="intro">A thoughtful space for your personal life.<br>Keep what matters, private.</p>
+      <div class="actions">
+        <button class="btn primary" data-screen="signup">Sign Up</button>
+        <button class="btn secondary" data-screen="login">Log In</button>
+        <button class="btn quiet" data-screen="view">View</button>
+      </div>
+    </div>
+    <footer class="welcome-footer">THE PROJECT OF PRIVACY</footer>
+  </main>
+
+  <main id="signup" class="screen hidden">
+    <section class="panel">
+      <button class="back" data-screen="welcome">← Back</button>
+      <p class="eyebrow">CREATE YOUR PRIVATE ACCOUNT</p><h2>Sign Up</h2>
+      <p class="muted">Choose your account credentials. Keep your private details safe.</p><p class="muted">We store your username, Private ID, hashed password and PIN, account date, payment Transaction IDs, subscription expiry, and your login time, method and device type.</p>
+      <form id="signup-form">
+        <label>Username <input name="username" minlength="4" maxlength="8" pattern="[A-Za-z0-9]{4,8}" required autocomplete="username" placeholder="4–8 English letters or numbers"></label>
+        <label>Password <input name="password" type="password" minlength="10" required autocomplete="new-password" placeholder="At least 10 characters"></label>
+        <label>10-digit Login PIN <input name="pin" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required placeholder="10 English digits"></label>
+        <button class="btn primary wide" type="submit">Create Account</button>
+      </form><p class="notice" id="signup-status" role="status"></p>
+    </section>
+  </main>
+
+  <main id="login" class="screen hidden">
+    <section class="panel">
+      <button class="back" data-screen="welcome">← Back</button>
+      <p class="eyebrow">WELCOME BACK</p><h2>Log In</h2>
+      <form id="login-form">
+        <label>Username or Private ID <input name="identity" required autocomplete="username"></label>
+        <label>Password <input name="password" type="password" required autocomplete="current-password"></label>
+        <button class="btn primary wide" type="submit">Log In</button>
+      </form><p class="notice" id="login-status" role="status"></p>
+    </section>
+  </main>
+
+  <main id="subscription" class="screen hidden">
+    <section class="panel">
+      <p class="eyebrow">ROYAL PRIVACY HIDE</p><h2>Activate your subscription</h2>
+      <p class="muted">Send the subscription fee through bKash to the number below. Then submit your Transaction ID. Your subscription starts only after manual verification.</p>
+      <div class="payment-box"><span class="muted">bKash payment number</span><strong id="payment-number">01329933969</strong><button class="copy" id="copy-number">Copy number</button></div>
+      <div class="price"><span>30 days</span><strong>৳5,250</strong></div>
+      <form id="payment-form">
+        <label>bKash Transaction ID <input name="transactionId" maxlength="80" required placeholder="Enter the exact Transaction ID"></label>
+        <button class="btn primary wide" type="submit">Submit Transaction ID</button>
+      </form>
+      <p class="support">Subscription not activated after payment? Contact <a href="mailto:professionalworkgmail@gmail.com">professionalworkgmail@gmail.com</a>. Please contact us within 24 hours so the payment can be checked and resolved.</p>
+      <p class="notice" id="payment-status" role="status"></p>
+      <button class="back" id="logout-from-sub">Log out</button>
+    </section>
+  </main>
+
+  <main id="account" class="screen hidden">
+    <section class="panel"><p class="eyebrow">YOUR ACCOUNT</p><h2 id="account-title">Account</h2>
+      <p class="muted" id="account-message"></p><div class="private-id" id="private-id"></div>
+      <button class="btn secondary wide" id="account-logout">Log Out</button>
+    </section>
+  </main>
+
+  <main id="view" class="screen hidden view-screen">
+    <header class="view-top"><button class="back" data-screen="welcome">← Back</button><span class="tn">T.N</span><span class="sample-label">READ-ONLY SAMPLE</span></header>
+    <section class="view-intro"><p class="eyebrow">THE PROJECT OF PRIVACY</p><h2>A private space,<br>thoughtfully organized.</h2><p class="muted">Explore a small visual sample. This preview is for viewing only. No actions or private features are available.</p></section>
+    <section class="sample-grid">
+      <article class="sample-card"><span class="number">01 / OVERVIEW</span><div class="sample-symbol">P<span>.</span></div><h3>Overview</h3><p>A calm view of your private space.</p><span class="tag">SAMPLE PREVIEW</span></article>
+      <article class="sample-card"><span class="number">02 / WORKPLACE</span><div class="work-visual"><i></i><i></i><i></i><i></i></div><h3>Workplace</h3><p>A considered space for personal work.</p><span class="tag">SAMPLE PREVIEW</span></article>
+      <article class="sample-card"><span class="number">03 / GROUPS</span><div class="group-visual"><i></i><i></i><i></i></div><h3>Groups</h3><p>Keep selected spaces organized.</p><span class="tag">SAMPLE PREVIEW</span></article>
+    </section>
+    <section class="view-bottom"><p>More pages and features are available with a subscription.</p><p>Subscribe to explore the complete Project Privacy experience.</p><button class="btn primary" data-screen="signup">Get Started</button></section>
+    <footer class="view-footer">THE PROJECT OF PRIVACY</footer>
+  </main>
+  <script src="/app.js"></script>
+</body></html>

@@ -1,0 +1,9 @@
+Render Web Service
+  Build Command: cd Backend && npm install
+  Start Command: cd Backend && npm start
+  Health Check Path: /health
+  Environment: DATABASE_URL (from Neon), JWT_SECRET (32+ random), ADMIN_KEY (long setup key)
+Admin: open /admin.html > Initial Admin Setup > enter ADMIN_KEY > then log in.
+Admin Two/Three: 2 logins and 2 logouts per day (Bangladesh time). Admin sessions expire after 12 hours.
+Done: client signup/login/payment, admin setup/login, roles, payment check, clients, subscriptions, logs.
+Pending: client modules, device file storage, recovery, Security Management, Owner Recovery, Admin Access Confirm.
